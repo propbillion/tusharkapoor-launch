@@ -712,7 +712,7 @@ document.addEventListener('click', function (e) {
    ============================================ */
 (function () {
   'use strict';
-  document.querySelectorAll('img').forEach((img) => {
+  document.querySelectorAll('img').forEach((img) => { if (img.complete && !img.naturalWidth && !img.dataset.retry) { img.dataset.retry = '1'; const s = img.getAttribute('src') || ''; img.setAttribute('src', s.indexOf('assets/') === 0 ? s.slice(7) : 'assets/' + s); }
     img.addEventListener('error', function () {
       if (img.dataset.retry) return;
       img.dataset.retry = '1';
