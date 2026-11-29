@@ -21,13 +21,20 @@
   img { content-visibility: auto; }
   .dev-mark img { background: #0E2D52 !important; }
   .hero-builder { display:flex; flex-direction:column; align-items:center; gap:.5rem; margin:0 auto 1.2rem; text-align:center; }
-  .hb-brand { font-family:'Inter',system-ui,sans-serif; font-size:clamp(11px,1.4vw,13px); font-weight:600; letter-spacing:.34em; text-transform:uppercase; color:rgba(255,255,255,.85); text-shadow:0 2px 10px rgba(0,0,0,.6); }
+  .hb-brand { font-family:'Inter',system-ui,sans-serif; font-size:clamp(11px,1.4vw,13px); font-weight:700; letter-spacing:.34em; text-transform:uppercase; color:#FFFFFF; text-shadow:0 2px 10px rgba(0,0,0,.6); }
   .hb-brand strong { color:#E9C878; }
   .hb-stars { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:.05em .3em; line-height:1.02; padding:.15em 0; }
-  .hb-name { font-family:'Source Serif 4',Georgia,serif; font-weight:700; font-size:clamp(42px,7.6vw,86px); letter-spacing:-.012em; white-space:nowrap; background:linear-gradient(180deg,#FFF6D2 0%,#F1D58E 38%,#D4A64A 70%,#A9762A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent; filter:drop-shadow(0 4px 18px rgba(0,0,0,.75)); }
-  .hb-amp { font-family:'Source Serif 4',Georgia,serif; font-style:italic; font-weight:400; font-size:clamp(30px,5vw,56px); color:#F2D89A; text-shadow:0 3px 14px rgba(0,0,0,.7); }
-  .hb-full { font-family:'Inter',system-ui,sans-serif; font-size:clamp(12px,1.5vw,14px); letter-spacing:.1em; color:rgba(255,255,255,.85); text-shadow:0 2px 10px rgba(0,0,0,.6); }
-  .hb-new { display:inline-flex; align-items:center; gap:.5em; margin-top:.2rem; padding:.42em 1.05em; border:1px solid rgba(233,200,120,.75); border-radius:999px; background:rgba(14,45,82,.55); backdrop-filter:blur(4px); font-family:'Inter',system-ui,sans-serif; font-size:clamp(11px,1.35vw,13px); font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:#F2D89A; }
+  .hb-name { font-family:'Playfair Display','Source Serif 4',Georgia,serif; font-weight:600; font-size:clamp(42px,7.4vw,84px); letter-spacing:.005em; white-space:nowrap; background:linear-gradient(180deg,#FFFFFF 0%,#F7F1E4 55%,#E3D3B2 100%); -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent; filter:drop-shadow(0 3px 14px rgba(0,0,0,.85)); }
+  .hb-amp { font-family:'Playfair Display','Source Serif 4',Georgia,serif; font-style:italic; font-weight:400; font-size:clamp(28px,4.6vw,52px); color:#D9C08A; text-shadow:0 3px 14px rgba(0,0,0,.8); }
+  .hb-with { font-family:'Playfair Display','Source Serif 4',Georgia,serif; font-style:italic; font-size:clamp(15px,1.9vw,19px); color:#FFFFFF; text-shadow:0 2px 10px rgba(0,0,0,.9); }
+  .hb-with b { font-style:normal; font-weight:600; color:#EAD9B0; }
+  .hero-inner-v2 h1.hero-locline { margin:.1rem auto 1rem !important; font-family:'Inter',system-ui,sans-serif !important; font-size:clamp(14px,1.8vw,17px) !important; line-height:1.4 !important; font-weight:700 !important; letter-spacing:.16em !important; text-transform:uppercase; color:#FFFFFF !important; text-shadow:0 2px 10px rgba(0,0,0,.9); }
+  .sr-only { position:absolute!important; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .hero-inner-v2 { position:relative; }
+  .hero-inner-v2::before { content:""; position:absolute; inset:-30px -24px; z-index:-1; pointer-events:none; background:radial-gradient(ellipse at 50% 32%, rgba(4,14,30,.72) 0%, rgba(4,14,30,.5) 45%, rgba(4,14,30,0) 78%); }
+  .hero-bg::after { background:linear-gradient(180deg, rgba(4,14,30,.55) 0%, rgba(4,14,30,.45) 40%, rgba(4,14,30,.7) 100%) !important; }
+  .hb-full { font-family:'Inter',system-ui,sans-serif; font-size:clamp(14px,1.8vw,17px); font-weight:600; line-height:1.45; letter-spacing:.02em; color:#FFFFFF; text-shadow:0 2px 10px rgba(0,0,0,.95); margin-top:.15rem; }
+  .hb-new { display:inline-flex; align-items:center; gap:.5em; margin-top:.2rem; padding:.42em 1.05em; border:1px solid rgba(233,200,120,.75); border-radius:999px; background:rgba(4,14,30,.7); backdrop-filter:blur(4px); font-family:'Inter',system-ui,sans-serif; font-size:clamp(11px,1.35vw,13px); font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:#F3E2B8; }
   .hb-new-dot { width:7px; height:7px; border-radius:50%; background:#F2D89A; box-shadow:0 0 0 0 rgba(242,216,154,.7); animation:hbPulse 1.8s infinite; }
   @keyframes hbPulse { 0% { box-shadow:0 0 0 0 rgba(242,216,154,.7); } 70% { box-shadow:0 0 0 9px rgba(242,216,154,0); } 100% { box-shadow:0 0 0 0 rgba(242,216,154,0); } }
   .best-slot { margin-top:.85rem; padding:.75rem .8rem .7rem; border:1.5px dashed rgba(201,162,74,.75); border-radius:14px; background:linear-gradient(180deg,rgba(255,246,214,.55),rgba(255,255,255,.35)); text-align:center; }
@@ -50,7 +57,7 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230E2D52'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Georgia,serif' font-size='40' font-weight='500' fill='%23D6BA78'%3ES%3C/text%3E%3C/svg%3E">
 
 <!-- Fonts: Source Serif 4 (display) + Inter (body) -->
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="styles.css?v=20261129s">
 <!-- Google tag (gtag.js) -->
@@ -115,17 +122,12 @@
       <span class="hb-brand">House of <strong>JETS</strong> Presents</span>
       <span class="hb-stars"><span class="hb-name">Ekta Kapoor</span><span class="hb-amp">&amp;</span><span class="hb-name">Tushar Kapoor</span></span>
       <span class="hb-new"><span class="hb-new-dot" aria-hidden="true"></span>All-New Premium Launch</span>
-      <span class="hb-full">Their new project, right next to their earlier one</span>
+      <span class="hb-full">Apne pichhle project ke bilkul paas,<br>naya premium project leke aaye hain</span>
+      <span class="hb-with">with <b>Jeetendra</b> &amp; <b>Shobha Kapoor</b></span>
       <span class="hb-rule" aria-hidden="true"></span>
     </div>
 
-    <h1 class="hero-mainline reveal reveal-d1">
-      Serenia <em class="hero-legacy-line">10 Acres · 9 Towers · 1,800 Residences</em>
-    </h1>
-
-    <p class="hero-support reveal reveal-d2">
-      Ultra-Luxury Living · Near Mukai Chowk, Kiwale
-    </p>
+    <h1 class="hero-locline reveal reveal-d1"><span class="sr-only">Serenia by House of JETS - </span>Near Mukai Chowk, Kiwale</h1>
 
     <p class="hero-headline-v2 hero-config-pill reveal reveal-d2">
       2 &amp; 3 BHK  |  2+2 &amp; 3+3 Simplex <br><em>2 BHK From ₹93 Lakh*</em>
