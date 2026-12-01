@@ -2,8 +2,8 @@
 // Uses account AW-18582289500 click conversions (WhatsApp + Call). Swap labels below if Serenia gets its own conversion actions.
 // (kept separate from other projects so reporting stays clean)
 var AW_ID = 'AW-18582289500';
-var CONV_WHATSAPP = 'SjhWCKaXtMEdENz43JxF'; // PO2_WhatsApp_Click - every wa.me button + both forms
-var CONV_CALL     = '8FElCOKjtMEdENz43JxF'; // PO2_Call_Click - every tel: button (floating call + sticky bar)
+var CONV_WHATSAPP = 'RRxzCPTPgcMdENz43JxF'; // SER_WhatsApp_Click - every wa.me button + both forms
+var CONV_CALL     = 'kblxCK3Fg8MdENz43JxF'; // SER_Call_Click - every tel: button (floating call + sticky bar)
 function trackConv(label) {
   if (typeof gtag !== 'function' || !label || label.indexOf('REPLACE_') === 0) return;
   gtag('event', 'conversion', { 'send_to': AW_ID + '/' + label });
